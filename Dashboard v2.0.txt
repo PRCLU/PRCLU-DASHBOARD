@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f9;
+      color: #333;
+    }
+    header {
+      background: #b30000;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      padding: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    h2, h3, h4 {
+      margin-top: 0;
+      color: #b30000;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 10px;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th, td {
+      padding: 8px;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📊 PRC La Union Chapter Dashboard</h1>
+  </header>
+
+  <div class="container">
+
+    <!-- Calendar + Duty Schedule -->
+    <div style="display:flex; gap:20px; flex-wrap:wrap;">
+      <!-- Calendar -->
+      <div class="card" style="flex:1; min-width:400px;">
+        <h3>📅 Upcoming Events</h3>
+        <iframe 
+          src="https://calendar.google.com/calendar/embed?src=jc.buenaventura%40redcross.org.ph&ctz=Asia%2FManila"
+          style="border:0; width:100%; height:600px;" 
+          frameborder="0" 
+          scrolling="no">
+        </iframe>
+      </div>
+
+      <!-- Staff Duty Schedule -->
+      <div class="card" style="flex:1; min-width:400px;">
+        <h3>👥 Blood Staff Duty Schedule</h3>
+        <iframe 
+          src="https://docs.google.com/spreadsheets/d/1MLq4VMEDTz7xKOrfQXfaMMe8nl1SqFWQ/preview"
+          style="border:0; width:100%; height:600px;" 
+          frameborder="0">
+        </iframe>
+      </div>
+    </div>
+
+    <!-- Guidelines Section -->
+    <div style="display:flex; gap:20px; flex-wrap:wrap; margin-top:20px;">
+      <!-- Outgoing Papers -->
+      <div class="card" style="flex:1; min-width:400px;">
+        <h3>📤 Outgoing Papers Guidelines</h3>
+        <p><b>Step 1:</b> Log all papers (for signing, travel orders, trip tickets, letters, reports, financial papers, memos, etc.) in the <i>Item Tracker Logbook > Outgoing</i>.</p>
+        <p><b>Step 2:</b> Indicate in the Remarks column who prepared the paper/letter and actions taken.</p>
+
+        <h4>📑 Sample Log (Outgoing)</h4>
+        <table>
+          <tr>
+            <th>Date</th>
+            <th>Item Released</th>
+            <th>Endorsed To</th>
+            <th>Remarks</th>
+          </tr>
+          <tr>
+            <td>10/4/2025</td>
+            <td>Trip Ticket on 10/8/2025 for DMMMSU MBD (for signing AVA & Driver)</td>
+            <td>AVA (let them sign)</td>
+            <td>10/4/2025 @5PM Prepared by: JCB</td>
+          </tr>
+          <tr>
+            <td>10/5/2025</td>
+            <td>Signed MBD Request for Manpower Letters<br>1. PGLU<br>2. BFP RO1<br>3. PROHEALTH<br>4. PCG<br>5. TIONGSAN<br>6. LUMS<br>7. PAMET<br>8. BFP Provincial</td>
+            <td>
+              1. DRO (let them sign)<br>10/5/2025 @5PM<br><br>
+              2. ADMIN (let them sign)<br>10/5/2025 @5PM
+            </td>
+            <td>
+              1. For field c/o DRO on (date)<br>
+              2. Photocopy given to Admin staff
+            </td>
+          </tr>
+          <tr>
+            <td>10/5/2025</td>
+            <td>LOA of JCB on 10/6/2025</td>
+            <td>Admin / AVA</td>
+            <td>10/5/2025 @9AM Prepared by: JCB</td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- Incoming Papers -->
+      <div class="card" style="flex:1; min-width:400px;">
+        <h3>📥 Incoming Papers Guidelines</h3>
+        <p><b>Step 1:</b> Log all incoming papers (signed docs, travel orders, trip tickets, letters, reports, financial papers, memos, etc.) in the <i>Item Tracker Logbook > Incoming</i>.</p>
+        <p><b>Step 2:</b> Photocopy all received papers and endorse a copy to Admin for filing.<br>
+          • For Field → 2 copies<br>
+          • General Admin → 1 copy
+        </p>
+        <p><b>Step 3:</b> 2–11 Duty Staff scans all papers received daily and saves them in the <i>2025 Daily Item Tracker</i> folder.</p>
+        <p><b>Step 4:</b> File all originals in archive files. (Exception: original field letters go to partner, only photocopy filed.)</p>
+        <p><b>Step 5:</b> Indicate actions in Remarks.</p>
+
+        <h4>📑 Sample Log (Incoming)</h4>
+        <table>
+          <tr>
+            <th>Date</th>
+            <th>Item Received</th>
+            <th>Endorsed To</th>
+            <th>Remarks</th>
+          </tr>
+          <tr>
+            <td>10/4/2025</td>
+            <td>Signed Trip Ticket on 10/8/2025 for DMMMSU MBD</td>
+            <td>2–11 Duty</td>
+            <td>
+              Received by: JCB<br>
+              1. Photocopied + original to driver<br>
+              2. Scanned + saved in GDrive<br>
+              3. Filed @ AF-34
+            </td>
+          </tr>
+          <tr>
+            <td>10/5/2025</td>
+            <td>Signed MBD Request for Manpower Letters<br>1. PGLU<br>2. BFP RO1<br>3. PROHEALTH<br>4. PCG<br>5. TIONGSAN<br>6. LUMS<br>7. PAMET<br>8. BFP Provincial</td>
+            <td>2–11 Duty</td>
+            <td>
+              Received by: JCB<br>
+              1. Scanned + filed<br>
+              2. Photocopied 2 copies (1 receiving, 1 admin)<br>
+              3. Endorsed to DRO + Admin Staff<br>
+              4. Filed @ AF-39
+            </td>
+          </tr>
+        </table>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
